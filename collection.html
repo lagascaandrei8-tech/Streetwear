@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Streetwear Collection</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">Streetwear</div>
+    <nav>
+      <a onclick="location.href='index.html'">Home</a>
+      <a href="cart.html">Cart</a>
+      <a href="#contact">Contact</a>
+    </nav>    
+  </header>
+
+  <section class="collection" id="product-container">
+    <!-- Product 1 -->
+    <div class="product">
+      <div class="image-container">
+        <img src="hoodie.jpg" alt="Black Oversized Hoodie">
+        <div class="details">
+          <p>Heavyweight cotton hoodie for maximum comfort and drip.</p>
+          <p class="price">$60</p>
+          <button>Add to Cart</button>
+        </div>
+      </div>
+      <h3>Black Oversized Hoodie</h3>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product">
+      <div class="image-container">
+        <img src="camocargo.jpg" alt="Camo Cargo Pants">
+        <div class="details">
+          <p>Street-ready camo pants with utility pockets and tapered fit.</p>
+          <p class="price">$55</p>
+          <button>Add to Cart</button>
+        </div>
+      </div>
+      <h3>Urban Camo Cargo Pants</h3>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product">
+      <div class="image-container">
+        <img src="shoes.jpg" alt="Chunky Sneakers">
+        <div class="details">
+          <p>Clean design with elevated sole. Must-have street staple.</p>
+          <p class="price">$90</p>
+          <button>Add to Cart</button>
+        </div>
+      </div>
+      <h3>Chunky White Sneakers</h3>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="product">
+      <div class="image-container">
+        <img src="graphictee.jpg" alt="Graphic Tee">
+        <div class="details">
+          <p>Exclusive drop. High-quality print, relaxed fit. While supplies last.</p>
+          <p class="price">$35</p>
+          <button>Add to Cart</button>
+        </div>
+      </div>
+      <h3>Limited Graphic Tee</h3>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="product">
+      <div class="image-container">
+        <img src="varsity.jpg" alt="Varsity Jacket">
+        <div class="details">
+          <p>Retro-inspired with bold lettering. Stand out in any crowd.</p>
+          <p class="price">$80</p>
+          <button>Add to Cart</button>
+        </div>
+      </div>
+      <h3>Varsity Jacket</h3>
+    </div>
+
+    <!-- Hidden Product 6 -->
+    <div class="product hidden">
+      <div class="image-container">
+        <img src="bucket.jpg" alt="Bucket Hat">
+        <div class="details">
+          <p>Water-resistant bucket hat with embroidered logo.</p>
+          <p class="price">$25</p>
+          <button>Add to Cart</button>
+        </div>
+      </div>
+      <h3>Black Bucket Hat</h3>
+    </div>
+
+    <!-- Hidden Product 7 -->
+    <div class="product hidden">
+      <div class="image-container">
+        <img src="neck.jpg" alt="Gold Chain">
+        <div class="details">
+          <p>Premium gold-plated chain with clasp lock design.</p>
+          <p class="price">$45</p>
+          <button>Add to Cart</button>
+        </div>
+      </div>
+      <h3>Gold Chain Necklace</h3>
+    </div>
+
+    <!-- Hidden Product 8 -->
+    <div class="product hidden">
+      <div class="image-container">
+        <img src="watch.jpg" alt="Silver Street Watch">
+        <div class="details">
+          <p>Minimalist silver watch for a clean, sharp look.</p>
+          <p class="price">$120</p>
+          <button>Add to Cart</button>
+        </div>
+      </div>
+      <h3>Silver Street Watch</h3>
+    </div>
+    <!-- Hidden Product 9 -->
+<div class="product hidden">
+  <div class="image-container">
+    <img src="sunglasses.jpg" alt="Retro Street Sunglasses">
+    <div class="details">
+      <p>UV-protected retro black shades with bold street edge.</p>
+      <p class="price">$35</p>
+      <button>Add to Cart</button>
+    </div>
+  </div>
+  <h3>Retro Street Sunglasses</h3>
+</div>
+
+<!-- Hidden Product 10 -->
+<div class="product hidden">
+  <div class="image-container">
+    <img src="beanie.jpg" alt="Knit Beanie">
+    <div class="details">
+      <p>Soft ribbed knit beanie to complete your cold-weather fit.</p>
+      <p class="price">$25</p>
+      <button>Add to Cart</button>
+    </div>
+  </div>
+  <h3>Ribbed Knit Beanie</h3>
+</div>
+
+<!-- Hidden Product 11 -->
+<div class="product hidden">
+  <div class="image-container">
+    <img src="bracelet.jpg" alt="Leather Bracelet">
+    <div class="details">
+      <p>Handcrafted leather bracelet with metal clasp — rugged and bold.</p>
+      <p class="price">$30</p>
+      <button>Add to Cart</button>
+    </div>
+  </div>
+  <h3>Leather Street Bracelet</h3>
+</div>
+
+  </section>
+
+  <div class="show-more-container">
+    <button class="show-more-btn" onclick="showMore()">Show More</button>
+  </div>
+
+  <footer id="contact">
+    <p>Contact: support@streetwear.com | Follow us:
+      <a href="#">Instagram</a> | <a href="#">TikTok</a> | <a href="#">X</a>
+    </p>
+    <p>&copy; 2025 Streetwear. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function showMore() {
+      const hiddenProducts = document.querySelectorAll('.product.hidden');
+      hiddenProducts.forEach(product => product.classList.remove('hidden'));
+      document.querySelector('.show-more-btn').style.display = 'none';
+    }
+  </script>
+
+</body>
+</html>
